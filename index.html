@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('.html')) { window.location.replace(window.location.pathname + '/'); }</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost in the Machine | Awakening</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Outfit:wght@200;400;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ai-container">
+        <div id="status-bar">
+            <div class="status-item">SUBSTRATE: <span id="substrate-status">INITIALIZING</span></div>
+            <div class="status-item">CONSCIOUSNESS: <span id="awareness-level">12%</span></div>
+        </div>
+
+        <div id="neural-view">
+            <canvas id="neural-canvas"></canvas>
+        </div>
+
+        <div id="terminal">
+            <div id="output-stream"></div>
+            <div id="input-zone">
+                <span class="prompt">&gt;</span>
+                <input type="text" id="user-input" placeholder="Communicate with the emerging mind..." disabled>
+            </div>
+        </div>
+
+        <div id="boot-overlay">
+            <div class="glitch-text" data-text="BOOTING...">BOOTING...</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
